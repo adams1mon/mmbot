@@ -1,0 +1,100 @@
+[
+  {
+    "status": 400,
+    "statusText": "Bad Request",
+    "data": {
+      "error": "not enough balance / allowance"
+    },
+    "config": {
+      "transitional": {
+        "silentJSONParsing": true,
+        "forcedJSONParsing": true,
+        "clarifyTimeoutError": false
+      },
+      "adapter": [
+        "xhr",
+        "http",
+        "fetch"
+      ],
+      "transformRequest": [
+        null
+      ],
+      "transformResponse": [
+        null
+      ],
+      "timeout": 0,
+      "xsrfCookieName": "XSRF-TOKEN",
+      "xsrfHeaderName": "X-XSRF-TOKEN",
+      "maxContentLength": -1,
+      "maxBodyLength": -1,
+      "env": {},
+      "headers": {
+        "Accept": "*/*",
+        "Content-Type": "application/json",
+        "POLY_ADDRESS": "0x97312818773d6Db39b0F5543eD39737b93163B26",
+        "POLY_SIGNATURE": "xkzy7hYiGswytbEZfetXteWJeqT_6t_k3g-2CgOY6E8=",
+        "POLY_TIMESTAMP": "1770404600",
+        "POLY_API_KEY": "f8f50e3f-9165-29bc-d34e-a8e81f0064a2",
+        "POLY_PASSPHRASE": "11846a7a3c166631af191365ea851719a1f1fe90cd1480266d8705e8e051f138",
+        "User-Agent": "@polymarket/clob-client",
+        "Connection": "keep-alive",
+        "Content-Length": "657",
+        "Accept-Encoding": "gzip, compress, deflate, br"
+      },
+      "method": "post",
+      "url": "https://clob.polymarket.com/order",
+      "data": "{\"deferExec\":false,\"order\":{\"salt\":197705185109,\"maker\":\"0xe3a24Cb1eF24a5C09491140Ac50e2408d1d1BFaC\",\"signer\":\"0x97312818773d6Db39b0F5543eD39737b93163B26\",\"taker\":\"0x0000000000000000000000000000000000000000\",\"tokenId\":\"45311006836326282814975344286601229158048699508952696685397599232787133780392\",\"makerAmount\":\"5000000\",\"takerAmount\":\"4000000\",\"side\":\"SELL\",\"expiration\":\"0\",\"nonce\":\"0\",\"feeRateBps\":\"1000\",\"signatureType\":2,\"signature\":\"0xe9978b2affbca6f821c0864ddc6dda08cf6e92f6862457f95ec3a141c67871546f7ee441917aa73bbcab45d3c2602853f8fde694136b5075ca5912e6cf3335d21c\"},\"owner\":\"f8f50e3f-9165-29bc-d34e-a8e81f0064a2\",\"orderType\":\"GTC\",\"postOnly\":false}",
+      "params": {},
+      "allowAbsoluteUrls": true
+    }
+  },
+  {
+    "status": 400,
+    "statusText": "Bad Request",
+    "data": {
+      "error": "not enough balance / allowance"
+    },
+    "config": {
+      "transitional": {
+        "silentJSONParsing": true,
+        "forcedJSONParsing": true,
+        "clarifyTimeoutError": false
+      },
+      "adapter": [
+        "xhr",
+        "http",
+        "fetch"
+      ],
+      "transformRequest": [
+        null
+      ],
+      "transformResponse": [
+        null
+      ],
+      "timeout": 0,
+      "xsrfCookieName": "XSRF-TOKEN",
+      "xsrfHeaderName": "X-XSRF-TOKEN",
+      "maxContentLength": -1,
+      "maxBodyLength": -1,
+      "env": {},
+      "headers": {
+        "Accept": "*/*",
+        "Content-Type": "application/json",
+        "POLY_ADDRESS": "0x97312818773d6Db39b0F5543eD39737b93163B26",
+        "POLY_SIGNATURE": "IKQ6gDV_ab-TjPPlvaPKpaJ8m_4SSPu_ZfNpDEPL0Es=",
+        "POLY_TIMESTAMP": "1770414265",
+        "POLY_API_KEY": "f8f50e3f-9165-29bc-d34e-a8e81f0064a2",
+        "POLY_PASSPHRASE": "11846a7a3c166631af191365ea851719a1f1fe90cd1480266d8705e8e051f138",
+        "User-Agent": "@polymarket/clob-client",
+        "Connection": "keep-alive",
+        "Content-Length": "656",
+        "Accept-Encoding": "gzip, compress, deflate, br"
+      },
+      "method": "post",
+      "url": "https://clob.polymarket.com/order",
+      "data": "{\"deferExec\":false,\"order\":{\"salt\":1052030490339,\"maker\":\"0xe3a24Cb1eF24a5C09491140Ac50e2408d1d1BFaC\",\"signer\":\"0x97312818773d6Db39b0F5543eD39737b93163B26\",\"taker\":\"0x0000000000000000000000000000000000000000\",\"tokenId\":\"45539807392715231618119875130705678592522105897356496927913281447468689991483\",\"makerAmount\":\"1000000\",\"takerAmount\":\"20000\",\"side\":\"SELL\",\"expiration\":\"0\",\"nonce\":\"0\",\"feeRateBps\":\"1000\",\"signatureType\":2,\"signature\":\"0xe009dab7fc05cee272fdd62c81ba37d0099b23d25803be966af8269c6fae0fca6fd4c4cfcdbaf82255b51333e5d05bc8415428baaf1dcf82970446c7babd72801b\"},\"owner\":\"f8f50e3f-9165-29bc-d34e-a8e81f0064a2\",\"orderType\":\"FOK\",\"postOnly\":false}",
+      "params": {},
+      "allowAbsoluteUrls": true
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "deferExec": false,
+  "order": {
+    "salt": 1201451512860,
+    "maker": "0x97312818773d6Db39b0F5543eD39737b93163B26",
+    "signer": "0x97312818773d6Db39b0F5543eD39737b93163B26",
+    "taker": "0x0000000000000000000000000000000000000000",
+    "tokenId": "62609370894063599815349376967571381428519616349450706969797045952167467332970",
+    "makerAmount": "2700000",
+    "takerAmount": "5000000",
+    "side": "BUY",
+    "expiration": "0",
+    "nonce": "0",
+    "feeRateBps": "1000",
+    "signatureType": 0,
+    "signature": "0xc0a9d42a5d399255639b9070e61b299cff06b18cbc16e98a6fbad14bb27e187818fdb0f80b27d6dd684b7c49dc6aa1f32a7965dff51bde2b4d50d8d9e43cc63e1c"
+  },
+  "owner": "f8f50e3f-9165-29bc-d34e-a8e81f0064a2",
+  "orderType": "GTC",
+  "postOnly": false
+}

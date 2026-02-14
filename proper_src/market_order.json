@@ -1,0 +1,11 @@
+{
+  "errorMsg": "",
+  "orderID": "0x97c2b7ff8cf3a7cd3031158fcbb981c7311da5bc81b23fd3e0cdd0ec0d68f53f",
+  "takingAmount": "0.42",
+  "makingAmount": "1",
+  "status": "matched",
+  "transactionsHashes": [
+    "0x0a88ab3ded7695dc57bbe7aa6e17ed59fd63cd7076017fce9f50ea325031bbe8"
+  ],
+  "success": true
+}
