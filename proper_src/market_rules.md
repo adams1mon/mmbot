@@ -40,3 +40,6 @@ specify how many shares we get.
 - OR we can set a price monitor and buy market for 1 usd when it's reached, then sell market all shares  -> fractional shares can't be sold ??? 
 
 - for some reason the user order feed doesn't return any updates
+
+## How do we track orders if there is no user order feed?
+- we 
